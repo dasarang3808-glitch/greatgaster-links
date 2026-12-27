@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>greatgaster | 영상에서 소개한 실속 장비·생활템 모음</title>
-<meta name="description" content="greatgaster 영상에서 소개한 스마트폰 촬영 장비, 겨울 방한템, 데스크 가습기·미니 온풍기를 한곳에서. 쿠팡 파트너스 제휴 링크 모음.">
+<meta name="description" content="greatgaster 영상에서 소개한 2026년 12월 가전디지털 베스트 TOP 10, 스마트폰 촬영 장비, 겨울 방한템, 데스크 가습기·미니 온풍기를 한곳에서. 쿠팡 파트너스 제휴 링크 모음.">
 <meta name="theme-color" content="#FAF8F5">
 <link rel="canonical" href="https://dasarang3808-glitch.github.io/greatgaster-links/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="greatgaster — 영상에서 소개한 실속 장비·생활템 모음">
-<meta property="og:description" content="촬영 장비 · 겨울 방한템 · 데스크·난방. 영상에서 소개한 상품 링크를 한곳에 모았습니다.">
+<meta property="og:description" content="가전디지털 베스트 TOP 10 · 촬영 장비 · 겨울 방한템 · 데스크·난방. 영상에서 소개한 상품 링크를 한곳에 모았습니다.">
 <meta property="og:url" content="https://dasarang3808-glitch.github.io/greatgaster-links/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231A1918'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23FAF8F5'%3Eg%3C/text%3E%3C/svg%3E">
@@ -54,6 +54,9 @@
   .disclosure .label{display:block; margin:0 0 3px; font-size:10.5px; font-weight:700; letter-spacing:.09em; color:var(--accent)}
   .disclosure p{margin:0; font-size:12.5px; line-height:1.62; color:var(--body); letter-spacing:-.005em}
 
+  /* tip right under disclosure */
+  .tip{margin:-13px 2px 18px; font-size:11px; line-height:1.55; color:var(--faint); letter-spacing:-.005em}
+
   /* filters */
   .filters{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 12px}
   .pill{
@@ -70,6 +73,21 @@
 
   .list-head{display:flex; justify-content:space-between; align-items:baseline; margin:0 2px 10px; font-size:11.5px; color:var(--faint)}
   .list-head strong{font-weight:650; color:var(--muted); font-variant-numeric:tabular-nums}
+
+  /* sections */
+  .group + .group{margin-top:28px}
+  .group[hidden]{display:none}
+  .group-head{margin:0 2px 11px}
+  .group-title{margin:0; font-size:16.5px; line-height:1.35; font-weight:750; letter-spacing:-.025em; color:var(--ink)}
+  .group-title .group-note{font-size:12.5px; font-weight:550; color:var(--muted); letter-spacing:-.01em}
+  .group-video{
+    display:inline-flex; align-items:center; gap:5px; margin-top:9px; padding:7px 11px; border:1px solid var(--line);
+    border-radius:999px; background:var(--card); text-decoration:none; font-size:12px; line-height:1.2;
+    color:var(--body); letter-spacing:-.005em;
+  }
+  .group-video .ico{font-size:9px; color:var(--accent)}
+  .group-video .ext{font-size:10px; color:var(--faint)}
+  .group-video:hover{border-color:#CFC8BE}
 
   /* cards */
   .list{display:flex; flex-direction:column; gap:12px}
@@ -134,13 +152,158 @@
     <p>이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
   </aside>
 
+  <p class="tip">유튜브 앱에서 상품 페이지가 까맣게 멈추면 우측 상단 ⋮ → Safari/크롬으로 열기를 눌러 주세요.</p>
+
   <nav class="filters" aria-label="카테고리 필터">
-    <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">전체 <span class="cnt">17</span></button><button type="button" class="pill" data-filter="photo" aria-pressed="false">촬영 장비 <span class="cnt">6</span></button><button type="button" class="pill" data-filter="winter" aria-pressed="false">겨울 방한템 <span class="cnt">6</span></button><button type="button" class="pill" data-filter="desk" aria-pressed="false">데스크·난방 <span class="cnt">5</span></button>
+    <button type="button" class="pill is-active" data-filter="all" aria-pressed="true">전체 <span class="cnt">27</span></button><button type="button" class="pill" data-filter="elec" aria-pressed="false">가전디지털 <span class="cnt">10</span></button><button type="button" class="pill" data-filter="photo" aria-pressed="false">촬영 장비 <span class="cnt">6</span></button><button type="button" class="pill" data-filter="winter" aria-pressed="false">겨울 방한템 <span class="cnt">6</span></button><button type="button" class="pill" data-filter="desk" aria-pressed="false">데스크·난방 <span class="cnt">5</span></button>
   </nav>
 
-  <p class="list-head"><strong id="result-count" aria-live="polite">전체 17개</strong><span>가격은 각 항목의 조회 시점 기준</span></p>
+  <p class="list-head"><strong id="result-count" aria-live="polite">전체 27개</strong><span>가격은 각 항목의 조회 시점 기준</span></p>
 
-  <section class="list" aria-label="상품 목록">
+  <section class="group" data-group="elec" aria-labelledby="group-elec-title">
+    <div class="group-head">
+      <h2 class="group-title" id="group-elec-title">2026년 12월 가전디지털 베스트 TOP 10 <span class="group-note">(12.27 기준 · 전원 로켓)</span></h2>
+      <a class="group-video" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상 보기 <span class="ext" aria-hidden="true">↗</span></a>
+    </div>
+    <div class="list">
+      <article class="card" data-category="elec" data-id="elec-1">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-01-airpods-5.jpg" width="600" height="600" alt="Apple 2026 에어팟 5 액티브 노이즈 캔슬링 블루투스 이어폰" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">01</span></p>
+            <h2 class="title">Apple 2026 에어팟 5 액티브 노이즈 캔슬링 블루투스 이어폰</h2>
+            <p class="price-row"><span class="price">179,100<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=9729244277&amp;itemId=29114723176&amp;vendorItemId=96039310973&amp;traceid=V0-113-54f5c5f3513f8e8d&amp;pt=0&amp;slot=1" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-2">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-02-logitech-g102.jpg" width="600" height="600" alt="로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">02</span></p>
+            <h2 class="title">로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스</h2>
+            <p class="price-row"><span class="price">23,100<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=6011227725&amp;itemId=19848126302&amp;vendorItemId=70778258892&amp;traceid=V0-113-38d0e1f44bf0cf88&amp;pt=0&amp;slot=2" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-3">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-03-maxsteel-gan-25w.jpg" width="600" height="600" alt="맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">03</span></p>
+            <h2 class="title">맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터</h2>
+            <p class="price-row"><span class="price">4,900<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=9506325370&amp;itemId=28325572495&amp;vendorItemId=95375952128&amp;traceid=V0-113-cb89503691f99db1&amp;pt=0&amp;slot=3" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-4">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-04-brita-filter.jpg" width="600" height="600" alt="브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">04</span></p>
+            <h2 class="title">브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p</h2>
+            <p class="price-row"><span class="price">21,200<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=9682171979&amp;itemId=23756832465&amp;vendorItemId=90781295338&amp;traceid=V0-113-cf60c26154a52b84&amp;pt=0&amp;slot=4" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-5">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-05-pantone-powerbank.jpg" width="600" height="600" alt="팬톤 PD 22.5W 고속충전 대용량 케이블 일체형 보조배터리 10000mAh" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">05</span></p>
+            <h2 class="title">팬톤 PD 22.5W 고속충전 대용량 케이블 일체형 보조배터리 10000mAh</h2>
+            <p class="price-row"><span class="price">18,900<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=7925483056&amp;itemId=21787007376&amp;vendorItemId=88835705816&amp;traceid=V0-113-f89728f61fd6871b&amp;pt=0&amp;slot=5" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-6">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-06-surge-multitap.jpg" width="600" height="600" alt="써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">생활용품<span class="sep">·</span>TOP 10 <span class="num">06</span></p>
+            <h2 class="title">써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p</h2>
+            <p class="price-row"><span class="price">9,300<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=19136228&amp;itemId=15675464183&amp;vendorItemId=82890936808&amp;traceid=V0-113-de69184e02f550ba&amp;pt=0&amp;slot=6" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-7">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-07-iriver-cable.jpg" width="600" height="600" alt="아이리버 C타입-C타입 패브릭 초고속 충전 데이터 케이블 60W" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">07</span></p>
+            <h2 class="title">아이리버 C타입-C타입 패브릭 초고속 충전 데이터 케이블 60W</h2>
+            <p class="price-row"><span class="price">5,020<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=8803472212&amp;itemId=25636725400&amp;vendorItemId=92626790654&amp;traceid=V0-113-4e0e1cdf04169745&amp;pt=0&amp;slot=7" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-8">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-08-cuckoo-microwave.jpg" width="600" height="600" alt="쿠쿠 전자레인지 다이얼식 20L" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">08</span></p>
+            <h2 class="title">쿠쿠 전자레인지 다이얼식 20L</h2>
+            <p class="price-row"><span class="price">52,820<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=6784715012&amp;itemId=15967393537&amp;vendorItemId=5493101444&amp;traceid=V0-113-70e181a43b411328&amp;pt=0&amp;slot=8" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-9">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-09-kitchenart-kettle.jpg" width="600" height="600" alt="키친아트 솔리드 전기주전자" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">09</span></p>
+            <h2 class="title">키친아트 솔리드 전기주전자</h2>
+            <p class="price-row"><span class="price">9,900<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=54610901&amp;itemId=190569020&amp;vendorItemId=3452026171&amp;traceid=V0-113-dde80951f4b65c5c&amp;pt=0&amp;slot=9" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card" data-category="elec" data-id="elec-10">
+        <div class="card-top">
+          <figure class="thumb"><img src="assets/elec-10-unix-ceramic-iron.jpg" width="600" height="600" alt="유닉스 세라믹 판고데기" loading="lazy" decoding="async"></figure>
+          <div class="info">
+            <p class="eyebrow-row">가전디지털<span class="sep">·</span>TOP 10 <span class="num">10</span></p>
+            <h2 class="title">유닉스 세라믹 판고데기</h2>
+            <p class="price-row"><span class="price">24,900<span class="won">원</span></span><span class="badge badge-rocket">로켓배송</span></p>
+            <p class="stamp">2026.12.27 기준</p>
+          </div>
+        </div>
+<div class="links-row"><a class="textlink" href="https://youtu.be/bOx8VVDsllM" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 영상</a></div>
+        <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=8729115745&amp;itemId=25361584612&amp;vendorItemId=3089081003&amp;traceid=V0-113-c054456fc302c5b1&amp;pt=0&amp;slot=10" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="group" data-group="prev" aria-labelledby="group-prev-title">
+    <div class="group-head">
+      <h2 class="group-title" id="group-prev-title">지난 영상 모음 <span class="group-note">촬영 장비 · 겨울 방한템 · 데스크·난방</span></h2>
+    </div>
+    <div class="list">
       <article class="card" data-category="photo" data-id="photo-1">
         <div class="card-top">
           <figure class="thumb"><img src="assets/camera-selumi-171.jpg" width="600" height="600" alt="셀루미 메가 스틱 올인원 스마트폰 셀카봉 삼각대 171.7cm" loading="lazy" decoding="async"></figure>
@@ -362,6 +525,7 @@
 <div class="links-row"><a class="textlink" href="https://youtu.be/dg2Nw4QbP6s" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>유튜브 TOP 5 영상</a></div>
         <a class="cta" href="https://link.coupang.com/re/AFFSDP?lptag=AF4298003&amp;pageKey=9136657663&amp;itemId=26890775453&amp;vendorItemId=93804571116&amp;traceid=V0-153-25d63071db390268&amp;clickBeacon=bac6fd20-0030-11f2-8e05-926063a73108%7E3&amp;requestid=20261225155929327165225421&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기 <span class="arrow" aria-hidden="true">→</span></a>
       </article>
+    </div>
   </section>
 
   <footer>
@@ -373,15 +537,20 @@
 <script>
 (function () {
   var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.group'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var head = document.getElementById('result-count');
-  var labels = { all: '전체', photo: '촬영 장비', winter: '겨울 방한템', desk: '데스크·난방' };
+  var labels = { all: '전체', elec: '가전디지털', photo: '촬영 장비', winter: '겨울 방한템', desk: '데스크·난방' };
   function apply(filter) {
     var shown = 0;
     cards.forEach(function (c) {
       var on = filter === 'all' || c.getAttribute('data-category') === filter;
       c.hidden = !on;
       if (on) shown++;
+    });
+    groups.forEach(function (g) {
+      var any = Array.prototype.some.call(g.querySelectorAll('.card'), function (c) { return !c.hidden; });
+      g.hidden = !any;
     });
     pills.forEach(function (p) {
       var active = p.getAttribute('data-filter') === filter;
