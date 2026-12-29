@@ -3,7 +3,8 @@
 greatgaster 유튜브 채널과 스레드(@rkddntlsrnrmf)에서 소개한 쿠팡 파트너스 제휴 상품을 한곳에 모은 프로필 링크 페이지입니다.
 
 - 주소: https://dasarang3808-glitch.github.io/greatgaster-links/
-- 구성: 2026년 12월 가전디지털 베스트 TOP 10 10개 · 촬영 장비 6개 · 겨울 방한템 6개 · 데스크·난방 5개 (전체 27개)
+- 구성: 겨울 방 가습기 비교 8개 · 2026년 12월 가전디지털 베스트 TOP 10 10개 · 촬영 장비 6개 · 겨울 방한템 6개 · 데스크·난방 5개 (전체 35개)
+- 겨울 방 가습기 초음파 vs 가열식 8종은 유튜브 영상(https://youtu.be/mV5js3FIcI4)과 30초 요약 Shorts(https://youtube.com/shorts/E-osahXa2aU)에서 소개한 상품입니다.
 - 2026년 12월 가전디지털 베스트 TOP 10은 유튜브 영상(https://youtu.be/bOx8VVDsllM)에서 소개한 상품입니다.
 
 ## 안내
