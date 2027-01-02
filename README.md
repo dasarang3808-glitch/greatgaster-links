@@ -3,7 +3,8 @@
 greatgaster 유튜브 채널과 스레드(@rkddntlsrnrmf)에서 소개한 쿠팡 파트너스 제휴 상품을 한곳에 모은 프로필 링크 페이지입니다.
 
 - 주소: https://dasarang3808-glitch.github.io/greatgaster-links/
-- 구성: 새해 계획 3개 · 겨울 실용템 3개 · 겨울 1인용 전기매트 3개 · 겨울 방 가습기 비교 8개 · 2026년 12월 가전디지털 베스트 TOP 10 10개 · 촬영 장비 6개 · 겨울 방한템 6개 · 데스크·난방 5개 (전체 44개)
+- 구성: 전동칫솔 비교 3개 · 새해 계획 3개 · 겨울 실용템 3개 · 겨울 1인용 전기매트 3개 · 겨울 방 가습기 비교 8개 · 2026년 12월 가전디지털 베스트 TOP 10 10개 · 촬영 장비 6개 · 겨울 방한템 6개 · 데스크·난방 5개 (전체 47개)
+- 전동칫솔 비교 3종(오랄비 DB5·iO2·iO10)은 스레드 9호(https://www.threads.com/@rkddntlsrnrmf/post/DhrtgxbmG4T)에서 소개한 상품입니다.
 - 새해 계획 3종(2027 다이어리·가계부·요가매트)은 스레드 8호(https://www.threads.com/@rkddntlsrnrmf/post/DhpnSU7mIWO)에서 소개한 상품입니다.
 - 겨울 실용템 3종(온풍기·손난로·보온병)은 유튜브 Shorts(https://youtube.com/shorts/_7I1duE4v-I)에서 소개한 상품입니다.
 - 겨울 1인용 전기매트 가격대별 3종은 유튜브 Shorts(https://youtube.com/shorts/0j9L_HrQFMc)에서 소개한 상품입니다.
